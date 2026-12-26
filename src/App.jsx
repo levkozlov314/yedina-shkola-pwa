@@ -9,6 +9,12 @@ const MONTHS = [
   { key: "2026-10", label: "Жовтень", color: "#f59e0b" },
   { key: "2026-11", label: "Листопад", color: "#8b5cf6" },
   { key: "2026-12", label: "Грудень", color: "#10b981" },
+  { key: "2027-01", label: "Січень",   color: "#3b82f6" },
+  { key: "2027-02", label: "Лютий",    color: "#6366f1" },
+  { key: "2027-03", label: "Березень", color: "#ec4899" },
+  { key: "2027-04", label: "Квітень",  color: "#14b8a6" },
+  { key: "2027-05", label: "Травень",  color: "#f97316" },
+
   
 ];
 
