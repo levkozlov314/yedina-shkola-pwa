@@ -9,6 +9,7 @@ const MONTHS = [
   { key: "2026-10", label: "Жовтень", color: "#f59e0b" },
   { key: "2026-11", label: "Листопад", color: "#8b5cf6" },
   { key: "2026-12", label: "Грудень", color: "#10b981" },
+  
 ];
 
 const SESSION_STORAGE_KEY = "esh_simulator_session_v1";
