@@ -84,7 +84,7 @@ export default function App() {
   });
 
   const [role, setRole] = useState("teacher");
-  const [fullName, setFullName] = useState("ПІБ вчителя/ ПІ учня");
+  const [fullName, setFullName] = useState(" ");
   const [classCode, setClassCode] = useState("ES-2026");
   const [selectedSubjects, setSelectedSubjects] = useState(["Українська мова"]);
   const [authLoading, setAuthLoading] = useState(false);
@@ -382,7 +382,7 @@ export default function App() {
   if (!session) {
     return (
       <div className="auth-wrap">
-        <h1>Єдина Школа — Симулятор (Вхід)</h1>
+        <h1>Лев'єш школа - Вхід</h1>
 
         <div className="role-switch">
           <button
