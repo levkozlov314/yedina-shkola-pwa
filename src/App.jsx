@@ -86,7 +86,6 @@ export default function App() {
   const [role, setRole] = useState("teacher");
   const [fullName, setFullName] = useState("Козлов Лев Віталійович");
   const [classCode, setClassCode] = useState("ES-2026");
-  const [selectedSubjects, setSelectedSubjects] = useState(["Геометрія"]);
   const [authLoading, setAuthLoading] = useState(false);
   const [authError, setAuthError] = useState("");
 
