@@ -23,11 +23,12 @@ const SESSION_STORAGE_KEY = "esh_simulator_session_v1";
 function buildDefaultSchedule(classCode, teacherSubjects) {
   const days = ["Понеділок", "Вівторок", "Середа", "Четвер", "П’ятниця"];
   const times = [
-    "08:30–09:15",
-    "09:25–10:10",
-    "10:30–11:15",
-    "11:35–12:20",
-    "12:30–13:15",
+    "08:30–09:10",
+    "09:15–09:55",
+    "10:15–10:55",
+    "11:00–11:40",
+    "12:00–12:40",
+    "12:45–13:25",
   ];
   const list = teacherSubjects.length ? teacherSubjects : ["Геометрія"];
   const rows = [];
