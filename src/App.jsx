@@ -84,7 +84,7 @@ export default function App() {
   });
 
   const [role, setRole] = useState("teacher");
-  const [fullName, setFullName] = useState(" ");
+  const [fullName, setFullName] = useState("");
   const [classCode, setClassCode] = useState("ES-2026");
   const [selectedSubjects, setSelectedSubjects] = useState(["Українська мова"]);
   const [authLoading, setAuthLoading] = useState(false);
